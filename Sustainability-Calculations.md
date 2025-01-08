@@ -13,4 +13,10 @@ CALCULATIONS
 |Acrylic| 8|-| 4| 0.5| 0.0113| 6.283*10^-6|117 | 10.5768| 
 |Acrylic| 7| 20| 0.2| 0.6| 0.0043| 2.4000*10^-6| 117| 3.5217|
 |-| -| -| -| -| -| -| -| 121.5267|
+
+
+
+Instead of using Acrylic sheet  which is 117MJ/Kg of unit embodied energy we can use Polypropylene of material which is having 64MJ/kg
+
+Instead of using Iron which is 25MJ/Kg of of unit embodied energy we can use gypsum of material which is having 23.5MJ/Kg
    
